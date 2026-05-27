@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Pacifico&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Fredoka", system-ui, -apple-system, sans-serif;
+  --font-romantic: "Pacifico", cursive;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(1deg);
+  }
+}
+
+@keyframes pulse-subtle {
+  0%, 100% {
+    transform: scale(1);
+    filter: drop-shadow(0 4px 6px rgba(239, 68, 68, 0.2));
+  }
+  50% {
+    transform: scale(1.05);
+    filter: drop-shadow(0 10px 15px rgba(239, 68, 68, 0.4));
+  }
+}
+
+@keyframes float-slower {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-15px) rotate(-1deg);
+  }
+}
+
+@keyframes twinkle {
+  0%, 100% {
+    opacity: 0.2;
+    transform: scale(0.8);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+}
+
+.animate-float-gift {
+  animation: float 4s ease-in-out infinite;
+}
+
+.animate-float-cloud {
+  animation: float-slower 6s ease-in-out infinite;
+}
+
+.animate-pulse-gift {
+  animation: pulse-subtle 3s ease-in-out infinite;
+}
+
+.animate-twinkle-star {
+  animation: twinkle 4s ease-in-out infinite;
+}

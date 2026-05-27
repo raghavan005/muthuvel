@@ -1,0 +1,6 @@
+{
+  "name": "Romantic Gift Presentation",
+  "description": "An interactive, beautifully designed single-page romantic gift website that allows users to discover a special video gift with cute interactive responses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
